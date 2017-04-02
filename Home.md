@@ -1,4 +1,4 @@
-# Dokumentacja - ANRO ćwiczenie 1
+## Dokumentacja - ANRO ćwiczenie 1
 Ten prosty program miał na celu zapoznanie się z podstawami pracy w środowisku ROS. Dzięki niemu poznaliśmy zasady działania środowiska, a w szczególności nauczyliśmy się korzystać z węzłów i opanowaliśmy komunikacje między poszczególnymi elementami środowiska.
 
 ## Pliki 
@@ -10,9 +10,9 @@ Ten prosty program miał na celu zapoznanie się z podstawami pracy w środowisk
 
 ## Włączenie symulacji
 Aby włączyć symulację należy wpisać kolejno następujące komendy 
-   *cd ~/catkin_ws
-   *source devel/setup.bash
-   *roslaunch beginner_tutorials turtlemimic.launch
+   *`cd ~/catkin_ws`
+   *`source devel/setup.bash`
+   *`roslaunch beginner_tutorials turtlemimic.launch`
 
 ## Sterowanie żółwiem
    * W aby pojechać do przodu.
