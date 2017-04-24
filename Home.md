@@ -12,4 +12,15 @@ Sterowanie robotem zostało zrelizowane przy pomocy joint_state_publisher, a wy�
 
 Dodatkowo stworzyliśmy program przekształcający pozycje w notacji dh na zapis roll-pitch-yaw.
 
+### Instrukcja uruchomienia 
+
+W terminalu wpisać 
+
+$ cd ~/catkin_ws
+$ source devel/setup.bash
+
+a w folderze beginner_tutorials
+
+$ roslaunch beginner_tutorials dynamic.launch model:=urdf/dynamic.urdf
+
 
