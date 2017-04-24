@@ -23,4 +23,8 @@ a w folderze beginner_tutorials
 
 $ roslaunch beginner_tutorials dynamic.launch model:=urdf/dynamic.urdf
 
+Struktura programu : 
+
+![](http://imgur.com/Zv2qo4Q)
+
 
