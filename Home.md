@@ -1,9 +1,9 @@
-### Anatomia Robotów
+# Anatomia Robotów
 
 ## Zadanie 2
 
-# Maciej Pawliński 
-# Tomasz Ziemnicki
+### Maciej Pawliński 
+### Tomasz Ziemnicki
 
 
 Zadanie miało na celu zapoznać nas z opisem robotów w urdf oraz z przeprowadzaniem prostych symulacji ruchu robotów wraz z wizualizacją. W tym celu stworzyliśmy dwa pliki : static.urdf oraz dynamic.urdf. Oba przedstawiają ten sam manipulator odpowiednio w ersji nieruchomej jak i dynamicznej.
