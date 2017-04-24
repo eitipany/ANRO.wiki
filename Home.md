@@ -23,11 +23,11 @@ a po przejściu do  folderu beginner_tutorials
 
 $ roslaunch beginner_tutorials dynamic.launch model:=urdf/dynamic.urdf
 
-Struktura manipulatora : 
+### Struktura manipulatora : 
 
 ![](http://i.imgur.com/Zv2qo4Q.png)
 
-Graf połączeń programu :
+### Graf połączeń programu :
 
 ![](http://i.imgur.com/NCTzSUi.png)
 
