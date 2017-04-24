@@ -10,8 +10,6 @@ Zadanie miało na celu zapoznać nas z opisem robotów w urdf oraz z przeprowadz
 
 Sterowanie robotem zostało zrelizowane przy pomocy joint_state_publisher, a wyświetlanie struktury manipulatora zaimplementowane zostało w programie rviz.
 
-
-
 Dodatkowo stworzyliśmy program przekształcający pozycje w notacji dh na zapis roll-pitch-yaw.
 
 ### Instrukcja uruchomienia 
