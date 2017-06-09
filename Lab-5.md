@@ -21,6 +21,9 @@ Niestety nie udalo nam sie napisac funkcji wykreslajacej kwadrat.
    2) jint.cpp  : oblicza zadanie kinematyki odwrotnej 
    3) joint.launch  uruchamia wszystkie programy
 
+## Graf programu:
+![](http://i.imgur.com/brVlBp1.png)
+
 
 
 
